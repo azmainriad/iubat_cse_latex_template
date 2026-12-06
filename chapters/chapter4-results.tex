@@ -1,0 +1,80 @@
+% =========================================================================
+% Chapter 4: Results and Discussion
+%
+% Student Guide:
+% - Replace the short guidance text and sample tables below with your actual
+%   experimental results and critical discussion.
+% - Keep table captions ABOVE the table and reference them via Table~\ref{...}.
+% =========================================================================
+
+\chapter{Results and Discussion}
+\label{ch:results}
+
+Present your experimental outcomes clearly and objectively using tables and figures, then interpret their significance in relation to your research objectives and existing literature.
+
+\section{Presenting Results}
+\label{sec:presenting-results}
+
+Organize your quantitative and qualitative results logically—by research question, experimental stage, or significance—summarizing key outcomes rather than raw outputs. Table~\ref{tab:basic-booktabs} and Table~\ref{tab:grouped-cmidrule} show two standard \texttt{booktabs} table styles for reference.
+
+% -------------------------------------------------------------------------
+% Sample Table 1: Basic three-rule table with booktabs
+% -------------------------------------------------------------------------
+\begin{table}[htbp]
+  \centering
+  \caption{Basic Table Layout with \texttt{booktabs} Rules.}
+  \label{tab:basic-booktabs}
+  \begin{tabular}{lcc}
+    \toprule
+    Method & Accuracy (\%) & Runtime (s) \\
+    \midrule
+    Baseline & 78.4 & 12.3 \\
+    Improved & 84.1 & 10.8 \\
+    Proposed & 91.6 & 8.4 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:basic-booktabs} illustrates a clean three-rule comparison across accuracy and runtime, followed by a brief narrative summary.
+
+% -------------------------------------------------------------------------
+% Sample Table 2: Multi-column header table with cmidrule
+% -------------------------------------------------------------------------
+\begin{table}[htbp]
+  \centering
+  \caption{Grouped Columns Using \texttt{cmidrule}.}
+  \label{tab:grouped-cmidrule}
+  \begin{tabular}{lcccc}
+    \toprule
+    & \multicolumn{2}{c}{Training} & \multicolumn{2}{c}{Test} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+    Model & Loss & Accuracy & Loss & Accuracy \\
+    \midrule
+    A & 0.42 & 0.88 & 0.51 & 0.83 \\
+    B & 0.39 & 0.90 & 0.48 & 0.85 \\
+    C & 0.31 & 0.93 & 0.41 & 0.89 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:grouped-cmidrule} demonstrates grouped multi-column headers using \texttt{\textbackslash multicolumn} and \texttt{\textbackslash cmidrule} to separate training and test metrics cleanly.
+
+\section{Interpreting Results in Discussion}
+\label{sec:interpreting-results}
+
+Interpret what your findings mean, explaining whether they confirm, extend, or challenge expectations, and compare them with prior studies in the literature \cite{saunders2019}.
+
+\section{Connecting to Research Objectives}
+\label{sec:connecting-objectives}
+
+Explicitly link your findings back to each objective and research question stated in Chapter~\ref{ch:introduction}, showing how your study addressed them.
+
+\section{Addressing Limitations}
+\label{sec:addressing-limitations}
+
+Acknowledge constraints such as dataset size, hardware limits, or modeling assumptions that may have affected the results, demonstrating academic rigor and transparency.
+
+\section{Highlighting Contributions and Implications}
+\label{sec:ch4-highlighting-contributions}
+
+Discuss how your results advance theoretical understanding, improve system efficiency, or offer practical industrial and societal applications.

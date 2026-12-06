@@ -1,0 +1,61 @@
+% =========================================================================
+% Chapter 3: Research Methodology
+%
+% Student Guide:
+% - Replace the short guidance text, sample figure, and equations below with
+%   your actual system design, workflow, and mathematical formulation.
+% - Save your images inside 'figures/' and update the path in \includegraphics.
+% =========================================================================
+
+\chapter{Research Methodology}
+\label{ch:methodology}
+
+Provide a clear, transparent, and reproducible account of how you designed and conducted your research, justifying why your chosen methodology best addresses the objectives in Chapter~\ref{ch:introduction} \cite{creswell2018}, \cite{yin2018}.
+
+\section{Proposed System Architecture}
+\label{sec:system-architecture}
+
+Describe your system architecture, core components, and end-to-end workflow, explaining the design rationale grounded in your literature review. Figure~\ref{fig:sample-architecture} shows how to attach and reference an image in this template.
+
+% -------------------------------------------------------------------------
+% Sample Figure (replace the image path with your own file inside 'figures/')
+% -------------------------------------------------------------------------
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[height=2.2cm,keepaspectratio]{figures/essentials/iubat_cse_logo.jpg}
+  \caption{Sample Image Attachment of the IUBAT CSE Logo (For Reference on How to Attach an Image).}
+  \label{fig:sample-architecture}
+\end{figure}
+
+Figure~\ref{fig:sample-architecture} demonstrates proper centered image placement, captioning below the figure, and in-text cross-referencing. Replace the path in \texttt{\textbackslash includegraphics} with your own diagram or chart saved inside the \texttt{figures/} folder, and write your figure explanation here.
+
+\subsection{Data Collection and Preprocessing}
+\label{sec:data-preprocessing}
+
+Specify your data sources, instruments, sampling or selection criteria, and preprocessing pipeline. Briefly outline how ethical considerations such as consent and confidentiality were maintained \cite{bera2018}, \cite{apa2017}.
+
+\section{Mathematical Formulation}
+\label{sec:math-formulation}
+
+Present the key algorithms, objective functions, and evaluation metrics used in your work. For example, with learning rate $\alpha = 0.001$ over $N$ samples, the Mean Squared Error (MSE) loss is defined in Equation~(\ref{eq:mse-loss}):
+\begin{equation}
+  \mathcal{L}_{\text{MSE}} = \frac{1}{N} \sum_{i=1}^{N} (y_i - \hat{y}_i)^2
+  \label{eq:mse-loss}
+\end{equation}
+where $y_i$ denotes the ground-truth value and $\hat{y}_i$ denotes the predicted output for the $i$-th sample.
+
+Classification metrics such as Accuracy and F1-Score can be written as numbered display equations, as shown in Equation~(\ref{eq:accuracy}) and Equation~(\ref{eq:f1-score}):
+\begin{equation}
+  \text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}
+  \label{eq:accuracy}
+\end{equation}
+\begin{equation}
+  F_1 = \frac{2 \cdot \text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}}
+  \label{eq:f1-score}
+\end{equation}
+where $TP$, $TN$, $FP$, and $FN$ denote true positives, true negatives, false positives, and false negatives.
+
+\section{Experimental Setup}
+\label{sec:experimental-setup}
+
+Detail your hardware and software tools, hyperparameter settings, validation splits, and steps taken to ensure validity, reliability, and reproducibility of your experiments.
